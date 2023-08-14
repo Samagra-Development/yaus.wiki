@@ -12,7 +12,7 @@ Before diving into the details of each technology used lets break the whole arch
  #### About Database
 Yaus uses a SQL database to store link data persistently. We use PostgreSql for this purpose since it is already battle tested and known for its extensibility, reliability, and adherence to SQL standards.
 
-##### Database Schema
+* #### Database Schema
 Here is a simplified representation of the Yaus database schema:
 
 | Table Name  | Columns                |
@@ -28,4 +28,5 @@ Here is a simplified representation of the Yaus database schema:
 |             | createdAt              |
 |             | params                 |
 
-The database schema includes multiple tables to store various data related to short links, users, and potentially other aspects of the application. Each table has its own set of columns to hold specific information.
+**link **table is the main table where we store all the info related to link as well as some required metadata like createdAt(Time of creation of link).  
+_hashId_ and _customHashId_ are the two filed which as a user you will be mostly working since these are the suffix appended to yaus base url makes your shorten URL. hashId is automatically assigned to each link on successful creation where a user can choose customHashId as per their wish until and unless its already been in use by someone else.  
