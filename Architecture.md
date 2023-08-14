@@ -9,4 +9,22 @@ Before diving into the details of each technology used lets break the whole arch
 * Server         : To handle all the business logic
 * Messaging Queue: To perform side affects asynchronously
 * Web client      : To interact with the yaus backend
- 
+ #### About Database
+Yaus uses a SQL database to store link data persistently. We use PostgreSql for this purpose since it is already battle tested and known for its extensibility, reliability, and adherence to SQL standards.
+
+##### Database Schema
+Here is a simplified representation of the Yaus database schema:
+
+| Table Name    | Columns                              |
+|---------------|--------------------------------------|
+| ShortLinks    | id (primary key)|
+|               | userID|
+|               | tags|
+|               | clicks|
+|               | url|
+|               | hashid|
+|               | project|
+|               | customHashId|
+|               | createdAt|
+|               | params|
+The database schema includes multiple tables to store various data related to short links, users, and potentially other aspects of the application. Each table has its own set of columns to hold specific information.
