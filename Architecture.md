@@ -35,8 +35,8 @@ _hashId_ and _customHashId_ are the two filed which as a user you will be mostly
 A router is a crucial component that handles the routing of incoming requests to specific handlers or functions based on the requested URL. Yaus uses Fastify as router. Fastify is a modern, high-performance web framework for Node.js. It is specifically designed to be fast and efficient, making it well-suited for building APIs and web applications that demand high-speed performance.  
 Whenever a request is made to yaus backend its first received by Fastify which then routes it to appropriate handler if such exists.
 Currently yaus supports only these endpoints.
-* GET /id  : redirect to orignal link by resolving a request made to shortened link
-* POST /register : To create a new shorten link
-* PATCH /update/id : To update information in already existing link
+* `GET /id`  : redirect to orignal link by resolving a request made to shortened link
+* `POST /register` : To create a new shorten link
+* `PATCH /update/id` : To update information in already existing link
 
 All in fastify router within yaus nestJs backend is where all the business logic resides and will be the area where you will be mostly speding time if you are a contributor or someone interested in modifying yaus as per your needs.  
