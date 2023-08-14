@@ -15,16 +15,17 @@ Yaus uses a SQL database to store link data persistently. We use PostgreSql for 
 ##### Database Schema
 Here is a simplified representation of the Yaus database schema:
 
-| Table Name    | Columns                              |
-|---------------|--------------------------------------|
-| ShortLinks    | id (primary key)|
-|               | userID|
-|               | tags|
-|               | clicks|
-|               | url|
-|               | hashid|
-|               | project|
-|               | customHashId|
-|               | createdAt|
-|               | params|
+| Table Name  | Columns                |
+|-------------|------------------------|
+| ShortLinks  | id (primary key)       |
+|             | userID                 |
+|             | tags                   |
+|             | clicks                 |
+|             | url                    |
+|             | hashid                 |
+|             | project                |
+|             | customHashId           |
+|             | createdAt              |
+|             | params                 |
+
 The database schema includes multiple tables to store various data related to short links, users, and potentially other aspects of the application. Each table has its own set of columns to hold specific information.
