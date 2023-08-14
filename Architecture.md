@@ -39,4 +39,4 @@ Currently yaus supports only these endpoints.
 * POST /register : To create a new shorten link
 * PATCH /update/id : To update information in already existing link
 
-All in fastify router within yaus nestJs backend is where all the business logic resides and will be the area where you will be mostly speding time if you are a contributor or someone interested in modifying yaus as per your needs.
+All in fastify router within yaus nestJs backend is where all the business logic resides and will be the area where you will be mostly speding time if you are a contributor or someone interested in modifying yaus as per your needs.  
