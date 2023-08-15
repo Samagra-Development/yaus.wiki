@@ -40,3 +40,13 @@ Currently yaus supports only these endpoints.
 * `PATCH /update/id` : To update information in already existing link
 
 All in fastify router within yaus nestJs backend is where all the business logic resides and will be the area where you will be mostly speding time if you are a contributor or someone interested in modifying yaus as per your needs.  
+
+#### About cache
+In yaus we are caching things both at the client side as well as server side. In client sied we are using apollo cache (part of apollo client itself) this is mostly been done in admin app. On the server side we are using redis to cache the link data to improve performance of our key endpoints.If you are a contributor interested in contributing to the yaus backend then exploring redis further would be worthwhile , this will significantly help you in understanding the yaus backend codebase.  
+
+#### About Messaging Queue
+Messaging Queue are a popular way of offloading heavy task in backend by pushing them to a queue and performing these tasks asynchronously with the help of consumers. In yaus we are using a popular Messaging queue namely RabbitMQ. These are mostly being used to perform write operation to the yaus db which are not urgent and can be performed async for example :- increasing click count is something thats not urgent and can be done async.  
+
+#### About Web client
+Yaus has a clean and minimal web client written in react to help users with the link creation and bunch of other features like dashboard etc. This is a cruical part of yaus since most of the users will be directly interating with this to create and manage their shorten links. If you are contributor who has even basic knowledge of frontend then this is where you should look for since it has a lot of beginner friendly issues to work upon.
+PS: look from a folder name frontend with the app folder , this is where the entire web client codebase resides.     
