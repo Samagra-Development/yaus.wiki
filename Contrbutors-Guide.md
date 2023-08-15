@@ -1,0 +1,1 @@
+A Beginner friendly guide for contributors
