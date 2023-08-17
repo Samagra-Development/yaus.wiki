@@ -90,7 +90,7 @@ npx nx serve api
 To start frontend app:
 
 ```bash
-npx nx serve admin
+npx nx serve frontend
 ```
 
 8. If everything is set up correctly, you should be able to access backend at `localhost:3333/api`. If this opens swagger ui your setup is correct.
