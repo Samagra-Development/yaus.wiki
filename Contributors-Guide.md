@@ -1,7 +1,7 @@
 #### A Beginner friendly guide for contributors  
 Contributing to an open source project can be tough especially for beginners who are not so familiar with navigating the codebase. This guide hopefully will help all such contributors to find a way in which they can contribute to yaus.
 
-Before getting starting out with contributing to an open source project it is always a good idea to spent some time understanding a high level overview of the parts with which it is made of, There is already an excellent description of Yaus architecture we will highly recommend you to check that out once it will help you later on to connect the dots.  
+Before getting starting out with contributing to an open source project it is always a good idea to spent some time understanding a high level overview of the parts with which it is made of, There is already an excellent description of [Yaus Architecture](https://github.com/Samagra-Development/yaus/wiki/Architecture) we will highly recommend you to check that out once it will help you later on to connect the dots.  
 
 We will dividing this guide into two parts broadly 
 1. Frontend 
