@@ -1,5 +1,7 @@
 ### High level overview of Yaus Architecture
-![Yaus HLD](https://github.com/Samagra-Development/yaus/blob/master/docs/images/hld.png)
+![YAUS HLD](https://github.com/Samagra-Development/yaus/assets/63303757/98734cba-c742-4a3b-9868-a248c6c59c56)
+
+<!-- ![Yaus HLD](https://github.com/Samagra-Development/yaus/blob/master/docs/images/hld.png) -->
 
 This diagram depicts a high level overview of yaus architecture. Don't worry if everything seems unfamiliar to you we will be diving into all of these things one by one in this guide.
 
