@@ -25,4 +25,17 @@ If you open the apps repo you will come across all the apps currently in yaus mo
 - admin : It contains an admin portal for yaus written in react
 - admin-e2e: As the name suggest it is an end-to-end testing for yaus admin using jest.
 - api : It contains the backend codebase of yaus written in nestJs
-- frontend & frontend-e2e: Frontend is the main web client of yaus which is integrated with the backe
+- frontend & frontend-e2e: Frontend is the main web client of yaus which is integrated with the backend and frontend-e2e is again for testing the frontend , it by defualt generated if you are generating an app using NX.  
+#### apps : frontend  
+For this guide we will be restricting ourselves to diving into main web client for yaus i.e frontend  
+![image](https://github.com/Samagra-Development/yaus/assets/63303757/8a31c690-a25b-41e1-a925-278d0fb9e2e7)  
+As you can see above the folder structure of frontend is similar to any react app which you might have generated using create-react-app.
+main.tsx is the main component which in turns call the app.tsx component in which you will find all the routes declared along with their componets mapped   
+If you want to wrap your whole app with something like we had done for PostHogProvider , then main.tsx is the place to look for otherwise for any other changes you mostly have to look for app.jsx and backtrack from there only.  
+- **components**: contains all the reusable components like header, footer , icons etc
+- **apis**:       contains all the functions required for api calls 
+- **assets**:     contains images and icons
+- **constants**:  contains constants data like config , routes etc 
+- **pages**:      contains all the pages like dashboard, SignUp etc 
+- **styles**:     contains all the stylesheets required in various components
+- **utils**:      contains helper function that can be reused at other places
