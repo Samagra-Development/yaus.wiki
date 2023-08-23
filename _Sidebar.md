@@ -7,7 +7,7 @@
 - Backend Guide
   - [Backend Guide](Backend-architecture-walkthrough)
 - Frontend Guide
-  - [Frontend Guide](Frontend-Code-contribution-demo)
+  - [Frontend Guide](Frontend-architecture-walkthrough)
 
 ### Contributing to YAUS
 - [Contributors Guide](Contributors-Guide)
