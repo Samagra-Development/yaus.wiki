@@ -5,9 +5,9 @@
 - [Architecture](Architecture)
 - [Installation Guide](Installation-Guide)
 - Backend Guide
-  - [Backend Guide](Backend-architecture-walkthrough)
+  - [Backend walkthrough video](Backend-architecture-walkthrough)
 - Frontend Guide
-  - [Frontend Guide](Frontend-architecture-walkthrough)
+  - [Frontend walkthrough video](Frontend-architecture-walkthrough)
 
 ### Contributing to YAUS
 - [Contributors Guide](Contributors-Guide)
