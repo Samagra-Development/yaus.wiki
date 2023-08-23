@@ -1,2 +1,2 @@
 To Do
-- [] Setting up frontend locally
+- [ ] Setting up frontend locally
