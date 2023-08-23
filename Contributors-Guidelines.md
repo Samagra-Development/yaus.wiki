@@ -1,6 +1,6 @@
 To Do
 - [ ] Common guidelines for contributors
-  - [ ] fromatting
+  - [ ] formatting
   - [ ] name convention
   - [ ] Opening a PR
   - [ ] PR structure
