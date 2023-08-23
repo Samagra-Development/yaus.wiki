@@ -1,2 +1,7 @@
-* point one
-* point two
+- [Home](Home)
+- [Architecture](Architecture)
+- [Backend Code Contribution Demo](Backend-code-contribution-demo)
+- [Contributors Guide](Contributors-Guide)
+- [Frontend Code Contribution Demo](Frontend-Code-contribution-demo)
+- [Installation Guide](Installation-Guide)
+- [Yaus Tech Stack and Learning Resources](Yaus-Tech-Stack-and-Learning-Resources)
