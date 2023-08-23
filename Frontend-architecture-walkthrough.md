@@ -1,1 +1,1 @@
-An actual code contribution to frontend 
+A walkthrough of frontend architecture
