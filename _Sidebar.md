@@ -1,7 +1,11 @@
-### Getting Started
+### Introduction to YAUS
 - [Home](Home)
+
+### Getting Started
 - [Architecture](Architecture)
-- [Backend Guide](Backend-code-contribution-demo)
-- [Contributors Guide](Contributors-Guide)
-- [Frontend Guide](Frontend-Code-contribution-demo)
 - [Installation Guide](Installation-Guide)
+- [Backend Guide](Backend-code-contribution-demo)
+- [Frontend Guide](Frontend-Code-contribution-demo)
+
+### Contributing to YAUS
+- [Contributors Guide](Contributors-Guide)
