@@ -1,1 +1,1 @@
-A walkthrough of backend architecture
+- [ ] A 2 min video walkthrough the yaus codebase.
