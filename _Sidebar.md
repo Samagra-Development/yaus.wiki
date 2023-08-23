@@ -5,7 +5,7 @@
 - [Architecture](Architecture)
 - [Installation Guide](Installation-Guide)
 - Backend Guide
-  - [Backend Guide](Backend-code-contribution-demo)
+  - [Backend Guide](Backend-architecture-walkthrough)
 - Frontend Guide
   - [Frontend Guide](Frontend-Code-contribution-demo)
 
