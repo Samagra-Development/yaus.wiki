@@ -4,7 +4,7 @@
 ### Getting Started
 - [Architecture](Architecture)
 - [Installation Guide](Installation-Guide)
-- [YAUS Overview](Contributors-Guide)
+- [YAUS Overview](Yaus-Guide)
 - Backend Guide
   - [Backend walkthrough video](Backend-architecture-walkthrough)
   - [Design](Backend-design)
